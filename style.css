@@ -1,0 +1,44 @@
+body{
+    background-color: brown;
+}
+
+.titulo{
+    font-family: "Inter";
+    display: flex;
+    justify-content: center;
+}
+
+.container1{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.caixa1{
+    background-color: lightcoral;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.container2{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.caixa2{
+    background-color: rgba(237, 116, 64, 0.987);
+    padding: 15px;
+    border-radius: 8px;
+}
+
+img{
+    max-width: 600px;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
